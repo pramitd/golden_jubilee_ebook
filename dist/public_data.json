@@ -2022,6 +2022,18 @@
           "caption": "Yogesh Kumar Degan: Now",
           "alt": "Yogesh Kumar Degan photograph 1",
           "order": 1
+        },
+        {
+          "src": "/assets/profiles/yogesh-kumar-degan/photo-2.jpg",
+          "caption": "Yogesh Kumar Degan with better half",
+          "alt": "Yogesh Kumar Degan photograph 2",
+          "order": 2
+        },
+        {
+          "src": "/assets/profiles/yogesh-kumar-degan/photo-3.jpg",
+          "caption": "Yogesh Kumar Degan with family",
+          "alt": "Yogesh Kumar Degan photograph 3",
+          "order": 3
         }
       ]
     }
@@ -2030,7 +2042,7 @@
     "sourceDocument": "Final_Year_Book_details_Baba_2026_NIT_Raipur_12_11_2026.docx",
     "indexEntries": 51,
     "profilesExtracted": 51,
-    "photographsExtracted": 166,
+    "photographsExtracted": 168,
     "indexOnlyEntries": []
   }
 }
